@@ -3,9 +3,9 @@
 import os
 
 SENTENCE = (
-    "mom i heard you crying in the kitchen after dad's funeral "
-    "and i pretended to be asleep instead of coming in, "
-    "i'm sorry i left you alone in there."
+    "mom i was awake when you cried in the kitchen the night "
+    "after dad's funeral, i heard the kettle and everything, "
+    "i'm sorry i stayed in bed instead of just sitting with you."
 )
 
 
